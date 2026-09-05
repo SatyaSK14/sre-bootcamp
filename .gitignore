@@ -1,0 +1,13 @@
+# Helm packaged charts
+*.tgz
+
+# Kubernetes local/generated files
+*.kubeconfig
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
